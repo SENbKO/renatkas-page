@@ -1,0 +1,44 @@
+:host{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;    
+    align-items: center;        
+    flex-direction: column;
+
+}
+
+.image-container{
+    top: -7vh;
+    position: relative;
+}
+
+.image-content{
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    max-width: 300px;
+    max-height: 250px;
+    border-radius: 6px;
+}
+
+.envelope{
+    width: 600px;
+    height: 450px;
+}
+
+.textfield{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    width: 600px;
+    height: 150px;
+    background-color: rgba(255, 183, 0, 0.532);
+}
+
+.loader circle {
+    stroke: red;
+  }
+

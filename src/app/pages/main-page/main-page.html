@@ -1,0 +1,28 @@
+<div class="image-container">
+    @if(response()?.imageUrl){
+        <img class="image-content" [src]="response()?.imageUrl" alt="">
+    }
+    <img class="envelope" src="/assets/envelope-min.png" alt="">
+    <mat-progress-spinner class="loader"  mode="indeterminate"
+        diameter="48"
+        color="primary"></mat-progress-spinner>
+</div>
+<div class="textfield">
+    @if(!!response()?.gptMessage){
+        <p style="font-family: var(--message-font);">{{response()?.gptMessage?.replaceAll('"', '')}}</p>
+    }@else {
+        <p>Message</p>
+    }
+</div>
+<div >
+    @if(loading()){
+        <mat-progress-spinner class="loader"  mode="indeterminate"
+        diameter="48"
+        color="primary"></mat-progress-spinner>
+    }
+</div>
+<div>
+    <button (click)="requestImageAWS()">Тицьни мене</button>
+</div>
+
+

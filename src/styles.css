@@ -1,1 +1,10 @@
-/* You can add global styles to this file, and also import other style files */
+@use 'custom-theme';
+:root{
+    --primary-color: pink;
+    --message-font: "Pacifico", cursive;
+}
+
+body{
+    font-size: 20px;
+    background-color: var(--primary-color);
+}
